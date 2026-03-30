@@ -1,0 +1,450 @@
+2026-03-27 11:06:47.277 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:06:47.305 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 3196 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:06:47.312 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:06:49.599 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:06:49.605 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:06:49.652 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 20 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:06:51.272 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:06:51.287 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:06:51.291 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:06:51.292 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:06:51.482 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:06:51.482 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4053 ms
+2026-03-27 11:06:55.913 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:06:55.953 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:06:56.242 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:06:56.492 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:06:56.597 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:06:57.091 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:06:57.201 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:06:59.536 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:06:59.580 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:07:00.972 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:07:01.464 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3b8ce72, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3ce4eb42, org.springframework.security.web.context.SecurityContextPersistenceFilter@1f596988, org.springframework.security.web.header.HeaderWriterFilter@41d8ac75, org.springframework.web.filter.CorsFilter@3a388769, org.springframework.security.web.authentication.logout.LogoutFilter@4767be27, com.taskplatform.filter.JwtAuthenticationFilter@68303c3e, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1bcdd302, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@648f48d3, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3054cdd3, org.springframework.security.web.session.SessionManagementFilter@64b20d9c, org.springframework.security.web.access.ExceptionTranslationFilter@58a0f75b, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@52737c1]
+2026-03-27 11:07:01.527 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:07:02.734 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:07:02.751 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-27 11:07:02.752 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-27 11:07:02.756 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-27 11:07:02.906 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-27 11:07:02.923 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-27 11:07:03.046 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:07:03.046 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-03-27 11:07:03.051 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:07:03.059 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:07:03.077 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-03-27 11:10:19.140 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:10:19.142 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 22560 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:10:19.144 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:10:20.196 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:10:20.199 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:10:20.224 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:10:21.228 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:10:21.238 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:10:21.241 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:10:21.242 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:10:21.430 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:10:21.431 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2234 ms
+2026-03-27 11:10:24.643 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:10:24.658 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:10:24.774 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:10:24.851 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:10:24.877 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:10:25.115 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:10:25.134 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:10:27.334 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:10:27.361 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:10:28.025 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:10:28.391 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@75ee6f89, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@210d3a42, org.springframework.security.web.context.SecurityContextPersistenceFilter@77020328, org.springframework.security.web.header.HeaderWriterFilter@7b2e931, org.springframework.web.filter.CorsFilter@356f20b7, org.springframework.security.web.authentication.logout.LogoutFilter@2a65e237, com.taskplatform.filter.JwtAuthenticationFilter@9d99851, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4377ed24, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1dcca426, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6f4adaab, org.springframework.security.web.session.SessionManagementFilter@6b3b2c34, org.springframework.security.web.access.ExceptionTranslationFilter@185339ed, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@b2da3a5]
+2026-03-27 11:10:28.423 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:10:28.995 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:10:29.009 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-27 11:10:29.010 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-27 11:10:29.013 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-27 11:10:29.176 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-27 11:10:29.189 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-27 11:10:29.299 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:10:29.299 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-03-27 11:10:29.302 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:10:29.306 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:10:29.320 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-03-27 11:11:48.776 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:11:48.776 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 20832 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:11:48.779 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:11:49.767 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:11:49.769 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:11:49.798 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:11:50.707 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:11:50.717 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:11:50.720 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:11:50.721 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:11:50.894 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:11:50.895 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2067 ms
+2026-03-27 11:11:54.072 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:11:54.088 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:11:54.223 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:11:54.383 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:11:54.451 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:11:54.687 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:11:54.701 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:11:56.887 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:11:56.918 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:11:57.587 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:11:58.028 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@76fc5687, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@53fbb2b4, org.springframework.security.web.context.SecurityContextPersistenceFilter@1115be8c, org.springframework.security.web.header.HeaderWriterFilter@34eaf9c1, org.springframework.web.filter.CorsFilter@7434ee13, org.springframework.security.web.authentication.logout.LogoutFilter@3fe98084, com.taskplatform.filter.JwtAuthenticationFilter@472c9f88, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1dfcf85a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6550ce46, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@44a14de0, org.springframework.security.web.session.SessionManagementFilter@6282f1eb, org.springframework.security.web.access.ExceptionTranslationFilter@54d60fa1, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@7402c49f]
+2026-03-27 11:11:58.063 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:11:58.658 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:11:58.668 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-27 11:11:58.672 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-27 11:11:58.679 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-27 11:11:58.719 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2026-03-27 11:11:59.026 [main] INFO  s.d.s.w.r.o.CachingOperationNameGenerator - Generating unique operation named: refreshCacheUsingPOST_1
+2026-03-27 11:11:59.124 [main] INFO  c.t.TaskPlatformApplication - Started TaskPlatformApplication in 10.845 seconds (JVM running for 11.28)
+2026-03-27 11:13:46.447 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-27 11:13:46.457 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-27 11:44:05.660 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:44:05.674 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 25392 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:44:05.677 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:44:07.383 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:44:07.387 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:44:07.432 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 22 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:44:09.078 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:44:09.094 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:44:09.098 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:44:09.099 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:44:09.265 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:44:09.265 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3461 ms
+2026-03-27 11:44:13.494 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:44:13.525 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:44:13.782 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:44:13.940 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:44:14.021 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:44:14.444 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:44:14.542 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:44:16.836 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:44:16.875 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:44:18.204 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:44:18.642 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@21abd3a3, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6d514259, org.springframework.security.web.context.SecurityContextPersistenceFilter@7b55fc83, org.springframework.security.web.header.HeaderWriterFilter@5c648e38, org.springframework.web.filter.CorsFilter@77e1b84c, org.springframework.security.web.authentication.logout.LogoutFilter@26723525, com.taskplatform.filter.JwtAuthenticationFilter@34065642, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5d200dce, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1a59500b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@12d8e6b6, org.springframework.security.web.session.SessionManagementFilter@c3836b6, org.springframework.security.web.access.ExceptionTranslationFilter@5eed2edf, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@70c99e13]
+2026-03-27 11:44:18.703 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:44:19.928 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:44:20.140 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-27 11:44:20.171 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-27 11:44:20.176 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:44:20.177 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-03-27 11:44:20.185 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:44:20.187 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:44:20.209 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-03-27 11:45:26.257 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:45:26.268 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 19640 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:45:26.271 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:45:27.826 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:45:27.831 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:45:27.891 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 41 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:45:29.355 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:45:29.369 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:45:29.371 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:45:29.371 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:45:29.690 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:45:29.690 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3297 ms
+2026-03-27 11:45:33.956 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:45:33.995 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:45:34.237 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:45:34.347 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:45:34.405 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:45:34.749 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:45:34.847 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:45:37.139 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:45:37.179 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:45:38.284 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:45:38.721 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@e4ef4c0, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5ca8bd01, org.springframework.security.web.context.SecurityContextPersistenceFilter@7891cf3, org.springframework.security.web.header.HeaderWriterFilter@3b77940f, org.springframework.web.filter.CorsFilter@7b10472e, org.springframework.security.web.authentication.logout.LogoutFilter@64ef2719, com.taskplatform.filter.JwtAuthenticationFilter@7878bbdb, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@349aeec4, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@78a165db, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@70e5737f, org.springframework.security.web.session.SessionManagementFilter@54970127, org.springframework.security.web.access.ExceptionTranslationFilter@7a34505a, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@341964d0]
+2026-03-27 11:45:38.761 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:45:40.293 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:45:40.441 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-27 11:45:40.456 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-27 11:45:40.461 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:45:40.462 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-03-27 11:45:40.471 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:45:40.474 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:45:40.496 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-03-27 11:45:50.059 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:45:50.069 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 21460 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:45:50.072 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:45:51.705 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:45:51.709 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:45:51.748 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:45:53.333 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:45:53.349 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:45:53.351 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:45:53.352 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:45:53.521 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:45:53.522 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3329 ms
+2026-03-27 11:45:57.865 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:45:57.893 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:45:58.157 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:45:58.311 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:45:58.361 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:45:58.830 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:45:58.948 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:46:01.292 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:46:01.335 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:46:02.433 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:46:02.842 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2f39b534, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@60fbc34d, org.springframework.security.web.context.SecurityContextPersistenceFilter@5bdb6ea8, org.springframework.security.web.header.HeaderWriterFilter@5030997b, org.springframework.web.filter.CorsFilter@7736c41e, org.springframework.security.web.authentication.logout.LogoutFilter@1df32c09, com.taskplatform.filter.JwtAuthenticationFilter@3b33fff9, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@44a13699, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@127d2aee, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5f911d24, org.springframework.security.web.session.SessionManagementFilter@3c6b300a, org.springframework.security.web.access.ExceptionTranslationFilter@1325f967, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@5340ccb9]
+2026-03-27 11:46:02.947 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:46:04.025 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:46:04.043 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-27 11:46:04.044 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-27 11:46:04.049 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-27 11:46:04.142 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2026-03-27 11:46:04.528 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-27 11:46:04.528 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-27 11:46:04.531 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-03-27 11:46:04.651 [main] INFO  s.d.s.w.r.o.CachingOperationNameGenerator - Generating unique operation named: refreshCacheUsingPOST_1
+2026-03-27 11:46:04.859 [main] INFO  c.t.TaskPlatformApplication - Started TaskPlatformApplication in 15.455 seconds (JVM running for 16.211)
+2026-03-27 11:49:37.344 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:49:37.346 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 16872 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:49:37.348 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:49:38.382 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:49:38.385 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:49:38.409 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:49:39.245 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:49:39.253 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:49:39.255 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:49:39.256 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:49:39.415 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:49:39.415 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2021 ms
+2026-03-27 11:49:42.618 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:49:42.631 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:49:42.770 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:49:42.863 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:49:42.899 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:49:43.148 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:49:43.165 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:49:45.411 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:49:45.442 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:49:46.152 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:49:46.510 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@53fbb2b4, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7434ee13, org.springframework.security.web.context.SecurityContextPersistenceFilter@64ed18ec, org.springframework.security.web.header.HeaderWriterFilter@5bbf744b, org.springframework.web.filter.CorsFilter@44a14de0, org.springframework.security.web.authentication.logout.LogoutFilter@5f33e6d, com.taskplatform.filter.JwtAuthenticationFilter@64dfb31d, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@590dea35, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@69f69078, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@50fd739d, org.springframework.security.web.session.SessionManagementFilter@120d6cbf, org.springframework.security.web.access.ExceptionTranslationFilter@1cb849b2, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@5d22604e]
+2026-03-27 11:49:46.543 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:49:47.162 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:49:47.303 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-27 11:49:47.325 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-27 11:49:47.328 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:49:47.329 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-03-27 11:49:47.333 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:49:47.334 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:49:47.350 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-03-27 11:50:43.557 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:50:43.559 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 10672 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:50:43.561 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:50:44.620 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:50:44.622 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:50:44.647 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:50:45.487 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:50:45.492 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:50:45.495 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:50:45.496 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:50:45.631 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:50:45.631 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2019 ms
+2026-03-27 11:50:48.794 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:50:48.809 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:50:48.929 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:50:49.005 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:50:49.030 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:50:49.236 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:50:49.250 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:50:51.443 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:50:51.472 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:50:52.129 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:50:52.511 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1b485c8b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@59b98ad1, org.springframework.security.web.context.SecurityContextPersistenceFilter@185339ed, org.springframework.security.web.header.HeaderWriterFilter@5f33e6d, org.springframework.web.filter.CorsFilter@591e5fd4, org.springframework.security.web.authentication.logout.LogoutFilter@f591271, com.taskplatform.filter.JwtAuthenticationFilter@44fb6ebd, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4470106b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@681311a7, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7bbd76b8, org.springframework.security.web.session.SessionManagementFilter@12548f9a, org.springframework.security.web.access.ExceptionTranslationFilter@79d14037, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@23a78c77]
+2026-03-27 11:50:52.540 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:50:53.115 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:50:53.125 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-27 11:50:53.126 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-27 11:50:53.129 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-27 11:50:53.166 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2026-03-27 11:50:53.458 [main] INFO  s.d.s.w.r.o.CachingOperationNameGenerator - Generating unique operation named: refreshCacheUsingPOST_1
+2026-03-27 11:50:53.538 [main] INFO  c.t.TaskPlatformApplication - Started TaskPlatformApplication in 10.473 seconds (JVM running for 10.911)
+2026-03-27 11:51:39.485 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:51:39.503 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 21168 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:51:39.510 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:51:41.375 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:51:41.379 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:51:41.434 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:51:42.832 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:51:42.846 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:51:42.848 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:51:42.848 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:51:43.025 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:51:43.025 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3384 ms
+2026-03-27 11:51:47.352 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:51:47.377 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:51:47.572 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:51:47.687 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:51:47.741 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:51:48.084 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:51:48.196 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:51:50.450 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:51:50.487 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:51:51.545 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:51:51.934 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@180cc0df, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@64f33dee, org.springframework.security.web.context.SecurityContextPersistenceFilter@6dbeaef8, org.springframework.security.web.header.HeaderWriterFilter@54970127, org.springframework.web.filter.CorsFilter@61c58320, org.springframework.security.web.authentication.logout.LogoutFilter@cb1c58c, com.taskplatform.filter.JwtAuthenticationFilter@248d3a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@77f529a6, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6516181f, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@10e4ee33, org.springframework.security.web.session.SessionManagementFilter@4eb48298, org.springframework.security.web.access.ExceptionTranslationFilter@12d35bc9, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@6cd7dc74]
+2026-03-27 11:51:51.973 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:51:53.009 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:51:53.023 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-27 11:51:53.025 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-27 11:51:53.028 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-27 11:51:53.094 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2026-03-27 11:51:53.486 [main] INFO  s.d.s.w.r.o.CachingOperationNameGenerator - Generating unique operation named: refreshCacheUsingPOST_1
+2026-03-27 11:51:53.600 [main] INFO  c.t.TaskPlatformApplication - Started TaskPlatformApplication in 14.742 seconds (JVM running for 15.665)
+2026-03-27 11:51:53.937 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-27 11:51:53.937 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-27 11:51:53.940 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-03-27 11:56:24.635 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:56:24.649 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 19628 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:56:24.651 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:56:26.444 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:56:26.450 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:56:26.658 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 51 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:56:28.495 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:56:28.510 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:56:28.513 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:56:28.514 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:56:28.704 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:56:28.704 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3933 ms
+2026-03-27 11:56:33.508 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:56:33.537 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:56:33.783 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:56:33.919 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:56:33.982 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:56:34.440 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:56:34.553 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:56:36.854 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:56:36.889 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:56:38.318 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:56:38.818 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@154b0748, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@35c00c, org.springframework.security.web.context.SecurityContextPersistenceFilter@52035328, org.springframework.security.web.header.HeaderWriterFilter@b787274, org.springframework.web.filter.CorsFilter@6cd7dc74, org.springframework.security.web.authentication.logout.LogoutFilter@37ade216, com.taskplatform.filter.JwtAuthenticationFilter@5dd747c1, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@54970127, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@749ee0e3, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6d695ec4, org.springframework.security.web.session.SessionManagementFilter@1df32c09, org.springframework.security.web.access.ExceptionTranslationFilter@4037cdb0, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@5f911d24]
+2026-03-27 11:56:38.876 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:56:40.278 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:56:40.422 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-27 11:56:40.435 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-27 11:56:40.438 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:56:40.439 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-03-27 11:56:40.445 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:56:40.446 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:56:40.476 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-03-27 11:57:29.642 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:57:29.662 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 28244 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:57:29.665 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:57:31.336 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:57:31.342 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:57:31.408 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 38 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:57:32.860 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:57:32.874 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:57:32.877 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:57:32.878 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:57:33.046 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:57:33.046 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3263 ms
+2026-03-27 11:57:37.495 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:57:37.523 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:57:37.715 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:57:37.818 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:57:37.872 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:57:38.215 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:57:38.300 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:57:40.585 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:57:40.620 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:57:41.810 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:57:42.219 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@154b0748, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@35c00c, org.springframework.security.web.context.SecurityContextPersistenceFilter@52035328, org.springframework.security.web.header.HeaderWriterFilter@b787274, org.springframework.web.filter.CorsFilter@6cd7dc74, org.springframework.security.web.authentication.logout.LogoutFilter@37ade216, com.taskplatform.filter.JwtAuthenticationFilter@37806be6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@54970127, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@749ee0e3, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6d695ec4, org.springframework.security.web.session.SessionManagementFilter@1df32c09, org.springframework.security.web.access.ExceptionTranslationFilter@4037cdb0, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@5f911d24]
+2026-03-27 11:57:42.265 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:57:43.292 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:57:43.309 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-27 11:57:43.311 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-27 11:57:43.316 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-27 11:57:43.383 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2026-03-27 11:57:43.770 [main] INFO  s.d.s.w.r.o.CachingOperationNameGenerator - Generating unique operation named: refreshCacheUsingPOST_1
+2026-03-27 11:57:43.888 [main] INFO  c.t.TaskPlatformApplication - Started TaskPlatformApplication in 14.889 seconds (JVM running for 15.603)
+2026-03-27 11:57:44.154 [RMI TCP Connection(3)-127.0.0.1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-27 11:57:44.154 [RMI TCP Connection(3)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-27 11:57:44.157 [RMI TCP Connection(3)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-03-27 11:58:12.119 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-27 11:58:12.149 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-27 11:58:53.291 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 11:58:53.304 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 24452 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 11:58:53.306 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 11:58:54.807 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 11:58:54.810 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 11:58:54.868 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 33 ms. Found 0 Redis repository interfaces.
+2026-03-27 11:58:56.294 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 11:58:56.306 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:58:56.308 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 11:58:56.309 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 11:58:56.474 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 11:58:56.474 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3052 ms
+2026-03-27 11:59:00.631 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 11:59:00.656 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 11:59:00.845 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 11:59:01.088 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 11:59:01.160 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 11:59:01.503 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 11:59:01.585 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 11:59:03.877 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 11:59:03.914 [main] INFO  c.t.service.impl.DictServiceImpl - 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 11:59:04.984 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 11:59:05.404 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6ec2d990, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1cfa7ee0, org.springframework.security.web.context.SecurityContextPersistenceFilter@b340615, org.springframework.security.web.header.HeaderWriterFilter@1ab85862, org.springframework.web.filter.CorsFilter@612290d, org.springframework.security.web.authentication.logout.LogoutFilter@45f95ac0, com.taskplatform.filter.JwtAuthenticationFilter@37806be6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4247093b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5bdb6ea8, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@57cff804, org.springframework.security.web.session.SessionManagementFilter@3c116f26, org.springframework.security.web.access.ExceptionTranslationFilter@11b14ae3, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@3180aee]
+2026-03-27 11:59:05.463 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 11:59:06.474 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 11:59:06.488 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-27 11:59:06.490 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-27 11:59:06.494 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-27 11:59:06.561 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2026-03-27 11:59:06.948 [main] INFO  s.d.s.w.r.o.CachingOperationNameGenerator - Generating unique operation named: refreshCacheUsingPOST_1
+2026-03-27 11:59:07.068 [main] INFO  c.t.TaskPlatformApplication - Started TaskPlatformApplication in 14.348 seconds (JVM running for 15.056)
+2026-03-27 11:59:07.804 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-27 11:59:07.805 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-27 11:59:07.808 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-03-27 12:00:00.003 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行解冻提醒任务
+2026-03-27 12:00:00.040 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 解冻提醒任务执行完成
+2026-03-27 12:05:00.008 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行自动解冻任务
+2026-03-27 12:05:00.032 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 自动解冻任务执行完成
+2026-03-27 12:09:36.949 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-27 12:09:36.958 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 7248 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-27 12:09:36.960 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 12:09:38.513 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-27 12:09:38.519 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-27 12:09:38.603 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 63 ms. Found 0 Redis repository interfaces.
+2026-03-27 12:09:40.094 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-27 12:09:40.110 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 12:09:40.113 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-27 12:09:40.113 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-27 12:09:40.277 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-27 12:09:40.277 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3211 ms
+2026-03-27 12:09:44.582 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-27 12:09:44.610 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-27 12:09:44.816 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-27 12:09:44.933 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-27 12:09:44.984 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-27 12:09:45.329 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-27 12:09:45.412 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-27 12:09:47.869 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-27 12:09:47.908 [main] INFO  c.t.service.impl.DictServiceImpl - ✅ 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-27 12:09:49.060 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-27 12:09:49.481 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@35c00c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6cd7dc74, org.springframework.security.web.context.SecurityContextPersistenceFilter@5614ae05, org.springframework.security.web.header.HeaderWriterFilter@4ec616d6, org.springframework.web.filter.CorsFilter@6d695ec4, org.springframework.security.web.authentication.logout.LogoutFilter@118e2487, com.taskplatform.filter.JwtAuthenticationFilter@1bdafb01, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3c4c7e51, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7891cf3, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@20556566, org.springframework.security.web.session.SessionManagementFilter@1aa31454, org.springframework.security.web.access.ExceptionTranslationFilter@27055a2a, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@3de383f7]
+2026-03-27 12:09:49.534 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-27 12:09:50.464 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 12:09:50.479 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-27 12:09:50.481 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-27 12:09:50.486 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-27 12:09:50.555 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2026-03-27 12:09:51.022 [main] INFO  s.d.s.w.r.o.CachingOperationNameGenerator - Generating unique operation named: refreshCacheUsingPOST_1
+2026-03-27 12:09:51.198 [main] INFO  c.t.TaskPlatformApplication - Started TaskPlatformApplication in 14.921 seconds (JVM running for 15.801)
+2026-03-27 12:09:51.356 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-27 12:09:51.380 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-27 12:09:51.411 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms

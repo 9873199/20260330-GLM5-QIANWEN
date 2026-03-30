@@ -1,0 +1,1267 @@
+2026-03-30 17:19:39.755 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-30 17:19:39.772 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 3412 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-30 17:19:39.774 [main] DEBUG c.t.TaskPlatformApplication - Running with Spring Boot v2.7.14, Spring v5.3.29
+2026-03-30 17:19:39.790 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-30 17:19:41.500 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-30 17:19:41.504 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-30 17:19:41.551 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 23 ms. Found 0 Redis repository interfaces.
+2026-03-30 17:19:41.996 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\DictDataMapper.class]
+2026-03-30 17:19:41.997 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\DictTypeMapper.class]
+2026-03-30 17:19:41.997 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\PaymentOrderMapper.class]
+2026-03-30 17:19:41.998 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\PointsAccountMapper.class]
+2026-03-30 17:19:41.998 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\PointsTransactionMapper.class]
+2026-03-30 17:19:41.998 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\RechargeOrderMapper.class]
+2026-03-30 17:19:41.999 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\SmsCodeMapper.class]
+2026-03-30 17:19:42.000 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\SysParamMapper.class]
+2026-03-30 17:19:42.000 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\SystemMessageMapper.class]
+2026-03-30 17:19:42.001 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\TaskApplyMapper.class]
+2026-03-30 17:19:42.001 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\TaskChatMapper.class]
+2026-03-30 17:19:42.002 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\TaskFreezeRecordMapper.class]
+2026-03-30 17:19:42.003 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\TaskMapper.class]
+2026-03-30 17:19:42.004 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\TaskParticipantMapper.class]
+2026-03-30 17:19:42.004 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\UserMapper.class]
+2026-03-30 17:19:42.005 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\WithdrawOrderMapper.class]
+2026-03-30 17:19:42.007 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'dictDataMapper' and 'com.taskplatform.mapper.DictDataMapper' mapperInterface
+2026-03-30 17:19:42.011 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'dictDataMapper'.
+2026-03-30 17:19:42.012 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'dictTypeMapper' and 'com.taskplatform.mapper.DictTypeMapper' mapperInterface
+2026-03-30 17:19:42.014 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'dictTypeMapper'.
+2026-03-30 17:19:42.014 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'paymentOrderMapper' and 'com.taskplatform.mapper.PaymentOrderMapper' mapperInterface
+2026-03-30 17:19:42.015 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'paymentOrderMapper'.
+2026-03-30 17:19:42.015 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'pointsAccountMapper' and 'com.taskplatform.mapper.PointsAccountMapper' mapperInterface
+2026-03-30 17:19:42.015 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'pointsAccountMapper'.
+2026-03-30 17:19:42.016 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'pointsTransactionMapper' and 'com.taskplatform.mapper.PointsTransactionMapper' mapperInterface
+2026-03-30 17:19:42.017 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'pointsTransactionMapper'.
+2026-03-30 17:19:42.018 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'rechargeOrderMapper' and 'com.taskplatform.mapper.RechargeOrderMapper' mapperInterface
+2026-03-30 17:19:42.018 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'rechargeOrderMapper'.
+2026-03-30 17:19:42.018 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'smsCodeMapper' and 'com.taskplatform.mapper.SmsCodeMapper' mapperInterface
+2026-03-30 17:19:42.020 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'smsCodeMapper'.
+2026-03-30 17:19:42.020 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'sysParamMapper' and 'com.taskplatform.mapper.SysParamMapper' mapperInterface
+2026-03-30 17:19:42.021 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'sysParamMapper'.
+2026-03-30 17:19:42.021 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'systemMessageMapper' and 'com.taskplatform.mapper.SystemMessageMapper' mapperInterface
+2026-03-30 17:19:42.022 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'systemMessageMapper'.
+2026-03-30 17:19:42.022 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'taskApplyMapper' and 'com.taskplatform.mapper.TaskApplyMapper' mapperInterface
+2026-03-30 17:19:42.023 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'taskApplyMapper'.
+2026-03-30 17:19:42.024 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'taskChatMapper' and 'com.taskplatform.mapper.TaskChatMapper' mapperInterface
+2026-03-30 17:19:42.024 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'taskChatMapper'.
+2026-03-30 17:19:42.024 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'taskFreezeRecordMapper' and 'com.taskplatform.mapper.TaskFreezeRecordMapper' mapperInterface
+2026-03-30 17:19:42.025 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'taskFreezeRecordMapper'.
+2026-03-30 17:19:42.026 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'taskMapper' and 'com.taskplatform.mapper.TaskMapper' mapperInterface
+2026-03-30 17:19:42.027 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'taskMapper'.
+2026-03-30 17:19:42.027 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'taskParticipantMapper' and 'com.taskplatform.mapper.TaskParticipantMapper' mapperInterface
+2026-03-30 17:19:42.028 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'taskParticipantMapper'.
+2026-03-30 17:19:42.029 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'userMapper' and 'com.taskplatform.mapper.UserMapper' mapperInterface
+2026-03-30 17:19:42.030 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'userMapper'.
+2026-03-30 17:19:42.030 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'withdrawOrderMapper' and 'com.taskplatform.mapper.WithdrawOrderMapper' mapperInterface
+2026-03-30 17:19:42.032 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'withdrawOrderMapper'.
+2026-03-30 17:19:43.430 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-30 17:19:43.447 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-30 17:19:43.450 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-30 17:19:43.451 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-30 17:19:43.645 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-30 17:19:43.646 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3759 ms
+2026-03-30 17:19:47.834 [main] WARN  c.t.service.impl.SysParamServiceImpl - Redis连接失败，使用本地内存作为参数缓存: Unable to connect to Redis; nested exception is io.lettuce.core.RedisConnectionException: Unable to connect to localhost:6379
+2026-03-30 17:19:47.835 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-30 17:19:47.863 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-30 17:19:48.154 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-30 17:19:48.313 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-30 17:19:48.388 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-30 17:19:48.538 [main] DEBUG c.t.filter.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-03-30 17:19:48.539 [main] DEBUG c.t.filter.TokenRefreshFilter - Filter 'tokenRefreshFilter' configured for use
+2026-03-30 17:19:48.716 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-30 17:19:48.821 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-30 17:19:51.116 [main] WARN  c.t.service.impl.DictServiceImpl - ❌ Redis连接失败，使用本地内存作为字典缓存: Unable to connect to Redis; nested exception is io.lettuce.core.RedisConnectionException: Unable to connect to localhost:6379
+2026-03-30 17:19:51.117 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-30 17:19:51.151 [main] INFO  c.t.service.impl.DictServiceImpl - ✅ 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-30 17:19:52.275 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-30 17:19:52.495 [main] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 94a6cae9-f34b-4e1d-adee-8fbd918d176e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-30 17:19:52.687 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@e4ef4c0, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5ca8bd01, org.springframework.security.web.context.SecurityContextPersistenceFilter@7891cf3, org.springframework.security.web.header.HeaderWriterFilter@3b77940f, org.springframework.web.filter.CorsFilter@7b10472e, org.springframework.security.web.authentication.logout.LogoutFilter@64ef2719, com.taskplatform.filter.JwtAuthenticationFilter@fd87c22, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@349aeec4, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@78a165db, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@70e5737f, org.springframework.security.web.session.SessionManagementFilter@54970127, org.springframework.security.web.access.ExceptionTranslationFilter@7a34505a, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@341964d0]
+2026-03-30 17:19:52.729 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-30 17:19:53.708 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-30 17:19:53.723 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-30 17:19:53.724 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-30 17:19:53.730 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-30 17:19:53.789 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2026-03-30 17:19:54.416 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-30 17:19:54.442 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-30 17:19:54.445 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-03-30 17:19:54.439 [main] INFO  s.d.s.w.r.o.CachingOperationNameGenerator - Generating unique operation named: refreshCacheUsingPOST_1
+2026-03-30 17:19:55.238 [main] INFO  c.t.TaskPlatformApplication - Started TaskPlatformApplication in 16.238 seconds (JVM running for 17.274)
+2026-03-30 17:20:09.482 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:09.483 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/auth/login
+2026-03-30 17:20:09.483 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 认证接口，放行
+2026-03-30 17:20:09.657 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - ========== API请求开始 ==========
+2026-03-30 17:20:09.657 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - 接口: AuthController.login()
+2026-03-30 17:20:09.658 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - 请求方式: POST /api/auth/login
+2026-03-30 17:20:09.952 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - 请求参数: {"body":{"password":"a8888888","phone":"19974960002"}}
+2026-03-30 17:20:09.953 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - 客户端IP: 0:0:0:0:0:0:0:1
+2026-03-30 17:20:09.953 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - =================================
+2026-03-30 17:20:09.958 [http-nio-8080-exec-1] INFO  c.t.controller.AuthController - 用户登录请求: 19974960002
+2026-03-30 17:20:10.046 [http-nio-8080-exec-1] ERROR com.taskplatform.aspect.ApiLogAspect - ========== API请求异常 ==========
+2026-03-30 17:20:10.048 [http-nio-8080-exec-1] ERROR com.taskplatform.aspect.ApiLogAspect - 接口: AuthController.login() 执行异常
+2026-03-30 17:20:10.049 [http-nio-8080-exec-1] ERROR com.taskplatform.aspect.ApiLogAspect - 异常信息: 用户不存在
+2026-03-30 17:20:10.053 [http-nio-8080-exec-1] ERROR com.taskplatform.aspect.ApiLogAspect - 异常详情: 
+com.taskplatform.exception.BusinessException: 用户不存在
+	at com.taskplatform.service.impl.AuthServiceImpl.login(AuthServiceImpl.java:120)
+	at com.taskplatform.service.impl.AuthServiceImpl$$FastClassBySpringCGLIB$$bc4fd261.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy.invokeMethod(CglibAopProxy.java:386)
+	at org.springframework.aop.framework.CglibAopProxy.access$000(CglibAopProxy.java:85)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:704)
+	at com.taskplatform.service.impl.AuthServiceImpl$$EnhancerBySpringCGLIB$$c2117e17.login(<generated>)
+	at com.taskplatform.controller.AuthController.login(AuthController.java:47)
+	at com.taskplatform.controller.AuthController$$FastClassBySpringCGLIB$$30131fad.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:793)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
+	at com.taskplatform.controller.AuthController$$EnhancerBySpringCGLIB$$736a73c1.login(<generated>)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:555)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:111)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at com.taskplatform.filter.TokenRefreshFilter.doFilterInternal(TokenRefreshFilter.java:60)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:337)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:115)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:122)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:126)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:109)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:149)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at com.taskplatform.filter.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:112)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:82)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:221)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:186)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:96)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.lang.Thread.run(Thread.java:750)
+2026-03-30 17:20:10.068 [http-nio-8080-exec-1] ERROR com.taskplatform.aspect.ApiLogAspect - =================================
+2026-03-30 17:20:10.072 [http-nio-8080-exec-1] ERROR c.t.exception.GlobalExceptionHandler - 业务异常: 用户不存在
+2026-03-30 17:20:10.073 [http-nio-8080-exec-1] ERROR c.t.exception.GlobalExceptionHandler - {}
+com.taskplatform.exception.BusinessException: 用户不存在
+	at com.taskplatform.service.impl.AuthServiceImpl.login(AuthServiceImpl.java:120)
+	at com.taskplatform.service.impl.AuthServiceImpl$$FastClassBySpringCGLIB$$bc4fd261.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy.invokeMethod(CglibAopProxy.java:386)
+	at org.springframework.aop.framework.CglibAopProxy.access$000(CglibAopProxy.java:85)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:704)
+	at com.taskplatform.service.impl.AuthServiceImpl$$EnhancerBySpringCGLIB$$c2117e17.login(<generated>)
+	at com.taskplatform.controller.AuthController.login(AuthController.java:47)
+	at com.taskplatform.controller.AuthController$$FastClassBySpringCGLIB$$30131fad.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:793)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
+	at com.taskplatform.controller.AuthController$$EnhancerBySpringCGLIB$$736a73c1.login(<generated>)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:555)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:111)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at com.taskplatform.filter.TokenRefreshFilter.doFilterInternal(TokenRefreshFilter.java:60)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:337)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:115)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:122)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:126)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:109)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:149)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at com.taskplatform.filter.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:112)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:82)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:221)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:186)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:96)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.lang.Thread.run(Thread.java:750)
+2026-03-30 17:20:28.762 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:28.763 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/
+2026-03-30 17:20:28.764 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:28.764 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:28.764 [http-nio-8080-exec-3] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.823 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.824 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/doc.html
+2026-03-30 17:20:52.824 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.825 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.825 [http-nio-8080-exec-7] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.848 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.849 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.849 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.850 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/app.043d2c47.css
+2026-03-30 17:20:52.850 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-vendors.f24a310a.css
+2026-03-30 17:20:52.850 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/app.1df65d9d.js
+2026-03-30 17:20:52.851 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.851 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.852 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.851 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.852 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.852 [http-nio-8080-exec-8] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.852 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.852 [http-nio-8080-exec-9] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.853 [http-nio-8080-exec-10] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.894 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.894 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-vendors.d59642c5.js
+2026-03-30 17:20:52.895 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.895 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.895 [http-nio-8080-exec-1] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.911 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.913 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-296622eb.20e6d994.css
+2026-03-30 17:20:52.913 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.914 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.914 [http-nio-8080-exec-2] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.921 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.921 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-d7d5f59c.a9ffbfcb.css
+2026-03-30 17:20:52.921 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.922 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.923 [http-nio-8080-exec-3] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.924 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.924 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-069eb437.907a4e2a.js
+2026-03-30 17:20:52.925 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.925 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.926 [http-nio-8080-exec-4] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.932 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.932 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-0d102d5a.144e3dee.js
+2026-03-30 17:20:52.933 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.933 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.933 [http-nio-8080-exec-5] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.936 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.937 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-0fd67716.d57e2c41.js
+2026-03-30 17:20:52.937 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.938 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.939 [http-nio-8080-exec-6] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.949 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.951 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-296622eb.e4e811f0.js
+2026-03-30 17:20:52.951 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.952 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.955 [http-nio-8080-exec-7] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.957 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.958 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0af44e.edce7802.js
+2026-03-30 17:20:52.959 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.959 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.961 [http-nio-8080-exec-9] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.974 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.974 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.974 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0da532.0b13c746.js
+2026-03-30 17:20:52.974 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0bd799.d2d95c02.js
+2026-03-30 17:20:52.974 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.975 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.975 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.976 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.976 [http-nio-8080-exec-10] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.976 [http-nio-8080-exec-8] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.985 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.985 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.986 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-3ec4aaa8.a79d19f8.js
+2026-03-30 17:20:52.986 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-3b888a65.8737ce4f.js
+2026-03-30 17:20:52.986 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.986 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.986 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.987 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.987 [http-nio-8080-exec-3] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.987 [http-nio-8080-exec-2] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:52.998 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.999 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-589faee0.f3951d02.js
+2026-03-30 17:20:52.999 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.999 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.000 [http-nio-8080-exec-4] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:53.000 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.001 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-735c675c.ecb8aa58.js
+2026-03-30 17:20:53.002 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.002 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.003 [http-nio-8080-exec-5] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:53.011 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.013 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-adb9e944.55c41d5b.js
+2026-03-30 17:20:53.014 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.015 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.016 [http-nio-8080-exec-1] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:53.022 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.022 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-d7d5f59c.42190458.js
+2026-03-30 17:20:53.022 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.023 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.024 [http-nio-8080-exec-6] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:53.026 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.026 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-f876db6c.4965fec9.js
+2026-03-30 17:20:53.027 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.028 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.029 [http-nio-8080-exec-9] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:53.418 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.418 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/swagger-resources
+2026-03-30 17:20:53.418 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.418 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.419 [http-nio-8080-exec-7] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:53.442 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.443 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/v2/api-docs
+2026-03-30 17:20:53.443 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.443 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.443 [http-nio-8080-exec-10] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:54.152 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:54.152 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/favicon.ico
+2026-03-30 17:20:54.153 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:54.153 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:54.154 [http-nio-8080-exec-8] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.308 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.308 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/doc.html
+2026-03-30 17:20:58.309 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.309 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.309 [http-nio-8080-exec-2] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.357 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.358 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.359 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.366 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/app.1df65d9d.js
+2026-03-30 17:20:58.366 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.367 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.367 [http-nio-8080-exec-5] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.360 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/app.043d2c47.css
+2026-03-30 17:20:58.363 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.363 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.367 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.370 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-vendors.f24a310a.css
+2026-03-30 17:20:58.371 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.371 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-vendors.d59642c5.js
+2026-03-30 17:20:58.371 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-296622eb.20e6d994.css
+2026-03-30 17:20:58.371 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-d7d5f59c.a9ffbfcb.css
+2026-03-30 17:20:58.373 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.373 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.374 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.374 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.376 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.374 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.375 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.375 [http-nio-8080-exec-3] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.375 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.377 [http-nio-8080-exec-6] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.377 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.380 [http-nio-8080-exec-9] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.379 [http-nio-8080-exec-4] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.379 [http-nio-8080-exec-1] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.402 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.382 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.393 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.394 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.410 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.428 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-296622eb.e4e811f0.js
+2026-03-30 17:20:58.441 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.428 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-069eb437.907a4e2a.js
+2026-03-30 17:20:58.428 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-0d102d5a.144e3dee.js
+2026-03-30 17:20:58.439 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-0fd67716.d57e2c41.js
+2026-03-30 17:20:58.440 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0af44e.edce7802.js
+2026-03-30 17:20:58.442 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.446 [http-nio-8080-exec-8] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.442 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.452 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.442 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.443 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.444 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.458 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0bd799.d2d95c02.js
+2026-03-30 17:20:58.459 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.444 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.456 [http-nio-8080-exec-7] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.457 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.457 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.459 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.473 [http-nio-8080-exec-6] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.459 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.460 [http-nio-8080-exec-10] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.470 [http-nio-8080-exec-3] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.473 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.473 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.474 [http-nio-8080-exec-5] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.477 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-3b888a65.8737ce4f.js
+2026-03-30 17:20:58.481 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.477 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0da532.0b13c746.js
+2026-03-30 17:20:58.488 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.488 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.488 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.488 [http-nio-8080-exec-2] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.489 [http-nio-8080-exec-9] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.489 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.489 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.489 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.491 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-735c675c.ecb8aa58.js
+2026-03-30 17:20:58.492 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-589faee0.f3951d02.js
+2026-03-30 17:20:58.492 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-3ec4aaa8.a79d19f8.js
+2026-03-30 17:20:58.492 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.493 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.498 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-adb9e944.55c41d5b.js
+2026-03-30 17:20:58.494 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.496 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.497 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.498 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.501 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.501 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.501 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.501 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.502 [http-nio-8080-exec-1] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.501 [http-nio-8080-exec-8] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.501 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-d7d5f59c.42190458.js
+2026-03-30 17:20:58.502 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-f876db6c.4965fec9.js
+2026-03-30 17:20:58.502 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.502 [http-nio-8080-exec-4] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.502 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.503 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.503 [http-nio-8080-exec-6] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.503 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.506 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.509 [http-nio-8080-exec-10] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.503 [http-nio-8080-exec-7] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.701 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.702 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/swagger-resources
+2026-03-30 17:20:58.702 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.702 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.703 [http-nio-8080-exec-5] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.706 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.707 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/favicon.ico
+2026-03-30 17:20:58.709 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.709 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.709 [http-nio-8080-exec-3] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:20:58.713 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.713 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/v2/api-docs
+2026-03-30 17:20:58.714 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.714 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.714 [http-nio-8080-exec-9] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 17:22:54.173 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:22:54.174 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/auth/login
+2026-03-30 17:22:54.174 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 认证接口，放行
+2026-03-30 17:22:54.180 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - ========== API请求开始 ==========
+2026-03-30 17:22:54.181 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - 接口: AuthController.login()
+2026-03-30 17:22:54.181 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - 请求方式: POST /api/auth/login
+2026-03-30 17:22:54.182 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - 请求参数: {"body":{"password":"a8888888","phone":"19974960002"}}
+2026-03-30 17:22:54.183 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - 客户端IP: 0:0:0:0:0:0:0:1
+2026-03-30 17:22:54.183 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - =================================
+2026-03-30 17:22:54.183 [http-nio-8080-exec-5] INFO  c.t.controller.AuthController - 用户登录请求: 19974960002
+2026-03-30 17:22:54.197 [http-nio-8080-exec-5] ERROR com.taskplatform.aspect.ApiLogAspect - ========== API请求异常 ==========
+2026-03-30 17:22:54.198 [http-nio-8080-exec-5] ERROR com.taskplatform.aspect.ApiLogAspect - 接口: AuthController.login() 执行异常
+2026-03-30 17:22:54.198 [http-nio-8080-exec-5] ERROR com.taskplatform.aspect.ApiLogAspect - 异常信息: 用户不存在
+2026-03-30 17:22:54.199 [http-nio-8080-exec-5] ERROR com.taskplatform.aspect.ApiLogAspect - 异常详情: 
+com.taskplatform.exception.BusinessException: 用户不存在
+	at com.taskplatform.service.impl.AuthServiceImpl.login(AuthServiceImpl.java:120)
+	at com.taskplatform.service.impl.AuthServiceImpl$$FastClassBySpringCGLIB$$bc4fd261.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy.invokeMethod(CglibAopProxy.java:386)
+	at org.springframework.aop.framework.CglibAopProxy.access$000(CglibAopProxy.java:85)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:704)
+	at com.taskplatform.service.impl.AuthServiceImpl$$EnhancerBySpringCGLIB$$c2117e17.login(<generated>)
+	at com.taskplatform.controller.AuthController.login(AuthController.java:47)
+	at com.taskplatform.controller.AuthController$$FastClassBySpringCGLIB$$30131fad.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:793)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
+	at com.taskplatform.controller.AuthController$$EnhancerBySpringCGLIB$$736a73c1.login(<generated>)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:555)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:111)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at com.taskplatform.filter.TokenRefreshFilter.doFilterInternal(TokenRefreshFilter.java:60)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:337)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:115)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:122)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:126)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:109)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:149)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at com.taskplatform.filter.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:112)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:82)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:221)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:186)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:96)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.lang.Thread.run(Thread.java:750)
+2026-03-30 17:22:54.210 [http-nio-8080-exec-5] ERROR com.taskplatform.aspect.ApiLogAspect - =================================
+2026-03-30 17:22:54.211 [http-nio-8080-exec-5] ERROR c.t.exception.GlobalExceptionHandler - 业务异常: 用户不存在
+2026-03-30 17:22:54.211 [http-nio-8080-exec-5] ERROR c.t.exception.GlobalExceptionHandler - {}
+com.taskplatform.exception.BusinessException: 用户不存在
+	at com.taskplatform.service.impl.AuthServiceImpl.login(AuthServiceImpl.java:120)
+	at com.taskplatform.service.impl.AuthServiceImpl$$FastClassBySpringCGLIB$$bc4fd261.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy.invokeMethod(CglibAopProxy.java:386)
+	at org.springframework.aop.framework.CglibAopProxy.access$000(CglibAopProxy.java:85)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:704)
+	at com.taskplatform.service.impl.AuthServiceImpl$$EnhancerBySpringCGLIB$$c2117e17.login(<generated>)
+	at com.taskplatform.controller.AuthController.login(AuthController.java:47)
+	at com.taskplatform.controller.AuthController$$FastClassBySpringCGLIB$$30131fad.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:793)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
+	at com.taskplatform.controller.AuthController$$EnhancerBySpringCGLIB$$736a73c1.login(<generated>)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:555)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:111)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at com.taskplatform.filter.TokenRefreshFilter.doFilterInternal(TokenRefreshFilter.java:60)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:337)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:115)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:122)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:126)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:109)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:149)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at com.taskplatform.filter.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:112)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:82)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:221)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:186)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:96)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.lang.Thread.run(Thread.java:750)
+2026-03-30 17:25:27.678 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:25:27.678 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/auth/login
+2026-03-30 17:25:27.679 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 认证接口，放行
+2026-03-30 17:25:27.682 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - ========== API请求开始 ==========
+2026-03-30 17:25:27.682 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - 接口: AuthController.login()
+2026-03-30 17:25:27.683 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - 请求方式: POST /api/auth/login
+2026-03-30 17:25:27.683 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - 请求参数: {"body":{"password":"a8888888","phone":"19999999991"}}
+2026-03-30 17:25:27.683 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - 客户端IP: 0:0:0:0:0:0:0:1
+2026-03-30 17:25:27.683 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - =================================
+2026-03-30 17:25:27.684 [http-nio-8080-exec-3] INFO  c.t.controller.AuthController - 用户登录请求: 19999999991
+2026-03-30 17:25:28.020 [http-nio-8080-exec-3] DEBUG com.taskplatform.util.JwtUtils - 生成Token - userId: 54, 有效期: 2592000000 毫秒
+2026-03-30 17:25:30.095 [http-nio-8080-exec-3] ERROR com.taskplatform.aspect.ApiLogAspect - ========== API请求异常 ==========
+2026-03-30 17:25:30.096 [http-nio-8080-exec-3] ERROR com.taskplatform.aspect.ApiLogAspect - 接口: AuthController.login() 执行异常
+2026-03-30 17:25:30.097 [http-nio-8080-exec-3] ERROR com.taskplatform.aspect.ApiLogAspect - 异常信息: Unable to connect to Redis; nested exception is io.lettuce.core.RedisConnectionException: Unable to connect to localhost:6379
+2026-03-30 17:25:30.099 [http-nio-8080-exec-3] ERROR com.taskplatform.aspect.ApiLogAspect - 异常详情: 
+org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis; nested exception is io.lettuce.core.RedisConnectionException: Unable to connect to localhost:6379
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.translateException(LettuceConnectionFactory.java:1689)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1597)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getNativeConnection(LettuceConnectionFactory.java:1383)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getConnection(LettuceConnectionFactory.java:1366)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getSharedConnection(LettuceConnectionFactory.java:1093)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getConnection(LettuceConnectionFactory.java:421)
+	at org.springframework.data.redis.core.RedisConnectionUtils.fetchConnection(RedisConnectionUtils.java:193)
+	at org.springframework.data.redis.core.RedisConnectionUtils.doGetConnection(RedisConnectionUtils.java:144)
+	at org.springframework.data.redis.core.RedisConnectionUtils.getConnection(RedisConnectionUtils.java:105)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:211)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:191)
+	at org.springframework.data.redis.core.AbstractOperations.execute(AbstractOperations.java:97)
+	at org.springframework.data.redis.core.DefaultValueOperations.set(DefaultValueOperations.java:325)
+	at com.taskplatform.util.RedisUtils.set(RedisUtils.java:33)
+	at com.taskplatform.service.impl.AuthServiceImpl.login(AuthServiceImpl.java:166)
+	at com.taskplatform.service.impl.AuthServiceImpl$$FastClassBySpringCGLIB$$bc4fd261.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy.invokeMethod(CglibAopProxy.java:386)
+	at org.springframework.aop.framework.CglibAopProxy.access$000(CglibAopProxy.java:85)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:704)
+	at com.taskplatform.service.impl.AuthServiceImpl$$EnhancerBySpringCGLIB$$c2117e17.login(<generated>)
+	at com.taskplatform.controller.AuthController.login(AuthController.java:47)
+	at com.taskplatform.controller.AuthController$$FastClassBySpringCGLIB$$30131fad.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:793)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
+	at com.taskplatform.controller.AuthController$$EnhancerBySpringCGLIB$$736a73c1.login(<generated>)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:555)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:111)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at com.taskplatform.filter.TokenRefreshFilter.doFilterInternal(TokenRefreshFilter.java:60)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:337)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:115)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:122)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:126)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:109)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:149)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at com.taskplatform.filter.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:112)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:82)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:221)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:186)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:96)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: io.lettuce.core.RedisConnectionException: Unable to connect to localhost:6379
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:78)
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:56)
+	at io.lettuce.core.AbstractRedisClient.getConnection(AbstractRedisClient.java:330)
+	at io.lettuce.core.RedisClient.connect(RedisClient.java:216)
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.lambda$getConnection$1(StandaloneConnectionProvider.java:115)
+	at java.util.Optional.orElseGet(Optional.java:267)
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.getConnection(StandaloneConnectionProvider.java:115)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1595)
+	... 144 common frames omitted
+Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: no further information: localhost/127.0.0.1:6379
+Caused by: java.net.ConnectException: Connection refused: no further information
+	at sun.nio.ch.SocketChannelImpl.checkConnect(Native Method)
+	at sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:715)
+	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:750)
+2026-03-30 17:25:30.105 [http-nio-8080-exec-3] ERROR com.taskplatform.aspect.ApiLogAspect - =================================
+2026-03-30 17:25:30.106 [http-nio-8080-exec-3] ERROR c.t.exception.GlobalExceptionHandler - 系统异常: 
+org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis; nested exception is io.lettuce.core.RedisConnectionException: Unable to connect to localhost:6379
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.translateException(LettuceConnectionFactory.java:1689)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1597)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getNativeConnection(LettuceConnectionFactory.java:1383)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getConnection(LettuceConnectionFactory.java:1366)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getSharedConnection(LettuceConnectionFactory.java:1093)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getConnection(LettuceConnectionFactory.java:421)
+	at org.springframework.data.redis.core.RedisConnectionUtils.fetchConnection(RedisConnectionUtils.java:193)
+	at org.springframework.data.redis.core.RedisConnectionUtils.doGetConnection(RedisConnectionUtils.java:144)
+	at org.springframework.data.redis.core.RedisConnectionUtils.getConnection(RedisConnectionUtils.java:105)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:211)
+	at org.springframework.data.redis.core.RedisTemplate.execute(RedisTemplate.java:191)
+	at org.springframework.data.redis.core.AbstractOperations.execute(AbstractOperations.java:97)
+	at org.springframework.data.redis.core.DefaultValueOperations.set(DefaultValueOperations.java:325)
+	at com.taskplatform.util.RedisUtils.set(RedisUtils.java:33)
+	at com.taskplatform.service.impl.AuthServiceImpl.login(AuthServiceImpl.java:166)
+	at com.taskplatform.service.impl.AuthServiceImpl$$FastClassBySpringCGLIB$$bc4fd261.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy.invokeMethod(CglibAopProxy.java:386)
+	at org.springframework.aop.framework.CglibAopProxy.access$000(CglibAopProxy.java:85)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:704)
+	at com.taskplatform.service.impl.AuthServiceImpl$$EnhancerBySpringCGLIB$$c2117e17.login(<generated>)
+	at com.taskplatform.controller.AuthController.login(AuthController.java:47)
+	at com.taskplatform.controller.AuthController$$FastClassBySpringCGLIB$$30131fad.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:793)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
+	at com.taskplatform.controller.AuthController$$EnhancerBySpringCGLIB$$736a73c1.login(<generated>)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:555)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:111)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at com.taskplatform.filter.TokenRefreshFilter.doFilterInternal(TokenRefreshFilter.java:60)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:337)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:115)
+	at org.springframework.security.web.access.intercept.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:122)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:126)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:81)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:109)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:149)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at com.taskplatform.filter.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:103)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:89)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:112)
+	at org.springframework.security.web.context.SecurityContextPersistenceFilter.doFilter(SecurityContextPersistenceFilter.java:82)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:55)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:346)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:221)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:186)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:354)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:267)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:96)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: io.lettuce.core.RedisConnectionException: Unable to connect to localhost:6379
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:78)
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:56)
+	at io.lettuce.core.AbstractRedisClient.getConnection(AbstractRedisClient.java:330)
+	at io.lettuce.core.RedisClient.connect(RedisClient.java:216)
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.lambda$getConnection$1(StandaloneConnectionProvider.java:115)
+	at java.util.Optional.orElseGet(Optional.java:267)
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.getConnection(StandaloneConnectionProvider.java:115)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1595)
+	... 144 common frames omitted
+Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: no further information: localhost/127.0.0.1:6379
+Caused by: java.net.ConnectException: Connection refused: no further information
+	at sun.nio.ch.SocketChannelImpl.checkConnect(Native Method)
+	at sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:715)
+	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:750)
+2026-03-30 18:00:00.015 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行解冻提醒任务
+2026-03-30 18:00:00.095 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 解冻提醒任务执行完成
+2026-03-30 18:05:00.012 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行自动解冻任务
+2026-03-30 18:05:00.092 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 自动解冻任务执行完成

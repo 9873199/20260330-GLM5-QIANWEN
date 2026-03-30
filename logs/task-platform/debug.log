@@ -1,0 +1,52 @@
+2026-03-30 17:19:39.774 [main] DEBUG c.t.TaskPlatformApplication - Running with Spring Boot v2.7.14, Spring v5.3.29
+2026-03-30 17:19:41.996 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\DictDataMapper.class]
+2026-03-30 17:19:41.997 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\DictTypeMapper.class]
+2026-03-30 17:19:41.997 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\PaymentOrderMapper.class]
+2026-03-30 17:19:41.998 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\PointsAccountMapper.class]
+2026-03-30 17:19:41.998 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\PointsTransactionMapper.class]
+2026-03-30 17:19:41.998 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\RechargeOrderMapper.class]
+2026-03-30 17:19:41.999 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\SmsCodeMapper.class]
+2026-03-30 17:19:42.000 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\SysParamMapper.class]
+2026-03-30 17:19:42.000 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\SystemMessageMapper.class]
+2026-03-30 17:19:42.001 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\TaskApplyMapper.class]
+2026-03-30 17:19:42.001 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\TaskChatMapper.class]
+2026-03-30 17:19:42.002 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\TaskFreezeRecordMapper.class]
+2026-03-30 17:19:42.003 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\TaskMapper.class]
+2026-03-30 17:19:42.004 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\TaskParticipantMapper.class]
+2026-03-30 17:19:42.004 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\UserMapper.class]
+2026-03-30 17:19:42.005 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [D:\github\makeFriends\target\classes\com\taskplatform\mapper\WithdrawOrderMapper.class]
+2026-03-30 17:19:42.007 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'dictDataMapper' and 'com.taskplatform.mapper.DictDataMapper' mapperInterface
+2026-03-30 17:19:42.011 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'dictDataMapper'.
+2026-03-30 17:19:42.012 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'dictTypeMapper' and 'com.taskplatform.mapper.DictTypeMapper' mapperInterface
+2026-03-30 17:19:42.014 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'dictTypeMapper'.
+2026-03-30 17:19:42.014 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'paymentOrderMapper' and 'com.taskplatform.mapper.PaymentOrderMapper' mapperInterface
+2026-03-30 17:19:42.015 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'paymentOrderMapper'.
+2026-03-30 17:19:42.015 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'pointsAccountMapper' and 'com.taskplatform.mapper.PointsAccountMapper' mapperInterface
+2026-03-30 17:19:42.015 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'pointsAccountMapper'.
+2026-03-30 17:19:42.016 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'pointsTransactionMapper' and 'com.taskplatform.mapper.PointsTransactionMapper' mapperInterface
+2026-03-30 17:19:42.017 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'pointsTransactionMapper'.
+2026-03-30 17:19:42.018 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'rechargeOrderMapper' and 'com.taskplatform.mapper.RechargeOrderMapper' mapperInterface
+2026-03-30 17:19:42.018 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'rechargeOrderMapper'.
+2026-03-30 17:19:42.018 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'smsCodeMapper' and 'com.taskplatform.mapper.SmsCodeMapper' mapperInterface
+2026-03-30 17:19:42.020 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'smsCodeMapper'.
+2026-03-30 17:19:42.020 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'sysParamMapper' and 'com.taskplatform.mapper.SysParamMapper' mapperInterface
+2026-03-30 17:19:42.021 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'sysParamMapper'.
+2026-03-30 17:19:42.021 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'systemMessageMapper' and 'com.taskplatform.mapper.SystemMessageMapper' mapperInterface
+2026-03-30 17:19:42.022 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'systemMessageMapper'.
+2026-03-30 17:19:42.022 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'taskApplyMapper' and 'com.taskplatform.mapper.TaskApplyMapper' mapperInterface
+2026-03-30 17:19:42.023 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'taskApplyMapper'.
+2026-03-30 17:19:42.024 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'taskChatMapper' and 'com.taskplatform.mapper.TaskChatMapper' mapperInterface
+2026-03-30 17:19:42.024 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'taskChatMapper'.
+2026-03-30 17:19:42.024 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'taskFreezeRecordMapper' and 'com.taskplatform.mapper.TaskFreezeRecordMapper' mapperInterface
+2026-03-30 17:19:42.025 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'taskFreezeRecordMapper'.
+2026-03-30 17:19:42.026 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'taskMapper' and 'com.taskplatform.mapper.TaskMapper' mapperInterface
+2026-03-30 17:19:42.027 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'taskMapper'.
+2026-03-30 17:19:42.027 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'taskParticipantMapper' and 'com.taskplatform.mapper.TaskParticipantMapper' mapperInterface
+2026-03-30 17:19:42.028 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'taskParticipantMapper'.
+2026-03-30 17:19:42.029 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'userMapper' and 'com.taskplatform.mapper.UserMapper' mapperInterface
+2026-03-30 17:19:42.030 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'userMapper'.
+2026-03-30 17:19:42.030 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'withdrawOrderMapper' and 'com.taskplatform.mapper.WithdrawOrderMapper' mapperInterface
+2026-03-30 17:19:42.032 [main] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'withdrawOrderMapper'.
+2026-03-30 17:19:48.538 [main] DEBUG c.t.filter.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-03-30 17:19:48.539 [main] DEBUG c.t.filter.TokenRefreshFilter - Filter 'tokenRefreshFilter' configured for use
+2026-03-30 17:25:28.020 [http-nio-8080-exec-3] DEBUG com.taskplatform.util.JwtUtils - 生成Token - userId: 54, 有效期: 2592000000 毫秒

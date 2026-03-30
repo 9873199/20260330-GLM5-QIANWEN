@@ -1,0 +1,264 @@
+2026-03-30 17:19:39.755 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-30 17:19:39.772 [main] INFO  c.t.TaskPlatformApplication - Starting TaskPlatformApplication using Java 1.8.0_331 on DESKTOP-BPAMAV8 with PID 3412 (D:\github\makeFriends\target\classes started by Administrator in D:\github\makeFriends)
+2026-03-30 17:19:39.790 [main] INFO  c.t.TaskPlatformApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-30 17:19:41.500 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-30 17:19:41.504 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-30 17:19:41.551 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 23 ms. Found 0 Redis repository interfaces.
+2026-03-30 17:19:43.430 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2026-03-30 17:19:43.447 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-30 17:19:43.450 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-30 17:19:43.451 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.78]
+2026-03-30 17:19:43.645 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2026-03-30 17:19:43.646 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3759 ms
+2026-03-30 17:19:47.835 [main] INFO  c.t.service.impl.SysParamServiceImpl - 开始初始化参数缓存...
+2026-03-30 17:19:47.863 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-30 17:19:48.154 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-30 17:19:48.313 [main] INFO  c.t.service.impl.SysParamServiceImpl - 参数已加载到本地内存，共26条
+2026-03-30 17:19:48.388 [main] INFO  com.taskplatform.util.JwtUtils - JWT Token有效期已加载: 2592000000 毫秒 (30 天)
+2026-03-30 17:19:48.716 [main] INFO  c.t.service.impl.AliyunSmsSender - ========== 阿里云短信客户端初始化（官方推荐方式） ==========
+2026-03-30 17:19:48.821 [main] INFO  c.t.service.impl.AliyunSmsSender - ✅ 阿里云短信客户端初始化成功（使用credentials-java自动管理凭证）
+2026-03-30 17:19:51.117 [main] INFO  c.t.service.impl.DictServiceImpl - 开始初始化字典缓存...
+2026-03-30 17:19:51.151 [main] INFO  c.t.service.impl.DictServiceImpl - ✅ 字典数据已加载到本地内存，共6个类型，21条数据
+2026-03-30 17:19:52.275 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-03-30 17:19:52.687 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@e4ef4c0, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5ca8bd01, org.springframework.security.web.context.SecurityContextPersistenceFilter@7891cf3, org.springframework.security.web.header.HeaderWriterFilter@3b77940f, org.springframework.web.filter.CorsFilter@7b10472e, org.springframework.security.web.authentication.logout.LogoutFilter@64ef2719, com.taskplatform.filter.JwtAuthenticationFilter@fd87c22, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@349aeec4, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@78a165db, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@70e5737f, org.springframework.security.web.session.SessionManagementFilter@54970127, org.springframework.security.web.access.ExceptionTranslationFilter@7a34505a, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@341964d0]
+2026-03-30 17:19:52.729 [main] INFO  s.d.s.w.WebMvcPropertySourcedRequestMappingHandlerMapping - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-30 17:19:53.708 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-30 17:19:53.723 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/api'
+2026-03-30 17:19:53.724 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Documentation plugins bootstrapped
+2026-03-30 17:19:53.730 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - Found 1 custom documentation plugin(s)
+2026-03-30 17:19:53.789 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
+2026-03-30 17:19:54.416 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-30 17:19:54.442 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-30 17:19:54.445 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-03-30 17:19:54.439 [main] INFO  s.d.s.w.r.o.CachingOperationNameGenerator - Generating unique operation named: refreshCacheUsingPOST_1
+2026-03-30 17:19:55.238 [main] INFO  c.t.TaskPlatformApplication - Started TaskPlatformApplication in 16.238 seconds (JVM running for 17.274)
+2026-03-30 17:20:09.482 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:09.483 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/auth/login
+2026-03-30 17:20:09.483 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 认证接口，放行
+2026-03-30 17:20:09.657 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - ========== API请求开始 ==========
+2026-03-30 17:20:09.657 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - 接口: AuthController.login()
+2026-03-30 17:20:09.658 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - 请求方式: POST /api/auth/login
+2026-03-30 17:20:09.952 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - 请求参数: {"body":{"password":"a8888888","phone":"19974960002"}}
+2026-03-30 17:20:09.953 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - 客户端IP: 0:0:0:0:0:0:0:1
+2026-03-30 17:20:09.953 [http-nio-8080-exec-1] INFO  com.taskplatform.aspect.ApiLogAspect - =================================
+2026-03-30 17:20:09.958 [http-nio-8080-exec-1] INFO  c.t.controller.AuthController - 用户登录请求: 19974960002
+2026-03-30 17:20:28.762 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:28.763 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/
+2026-03-30 17:20:28.764 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:28.764 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.823 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.824 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/doc.html
+2026-03-30 17:20:52.824 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.825 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.848 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.849 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.849 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.850 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/app.043d2c47.css
+2026-03-30 17:20:52.850 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-vendors.f24a310a.css
+2026-03-30 17:20:52.850 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/app.1df65d9d.js
+2026-03-30 17:20:52.851 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.851 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.852 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.851 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.852 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.852 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.894 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.894 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-vendors.d59642c5.js
+2026-03-30 17:20:52.895 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.895 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.911 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.913 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-296622eb.20e6d994.css
+2026-03-30 17:20:52.913 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.914 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.921 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.921 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-d7d5f59c.a9ffbfcb.css
+2026-03-30 17:20:52.921 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.922 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.924 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.924 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-069eb437.907a4e2a.js
+2026-03-30 17:20:52.925 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.925 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.932 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.932 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-0d102d5a.144e3dee.js
+2026-03-30 17:20:52.933 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.933 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.936 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.937 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-0fd67716.d57e2c41.js
+2026-03-30 17:20:52.937 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.938 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.949 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.951 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-296622eb.e4e811f0.js
+2026-03-30 17:20:52.951 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.952 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.957 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.958 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0af44e.edce7802.js
+2026-03-30 17:20:52.959 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.959 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.974 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.974 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.974 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0da532.0b13c746.js
+2026-03-30 17:20:52.974 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0bd799.d2d95c02.js
+2026-03-30 17:20:52.974 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.975 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.975 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.976 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.985 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.985 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.986 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-3ec4aaa8.a79d19f8.js
+2026-03-30 17:20:52.986 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-3b888a65.8737ce4f.js
+2026-03-30 17:20:52.986 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.986 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.986 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.987 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:52.998 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:52.999 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-589faee0.f3951d02.js
+2026-03-30 17:20:52.999 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:52.999 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.000 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.001 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-735c675c.ecb8aa58.js
+2026-03-30 17:20:53.002 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.002 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.011 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.013 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-adb9e944.55c41d5b.js
+2026-03-30 17:20:53.014 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.015 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.022 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.022 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-d7d5f59c.42190458.js
+2026-03-30 17:20:53.022 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.023 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.026 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.026 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-f876db6c.4965fec9.js
+2026-03-30 17:20:53.027 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.028 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.418 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.418 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/swagger-resources
+2026-03-30 17:20:53.418 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.418 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:53.442 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:53.443 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/v2/api-docs
+2026-03-30 17:20:53.443 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:53.443 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:54.152 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:54.152 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/favicon.ico
+2026-03-30 17:20:54.153 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:54.153 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.308 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.308 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/doc.html
+2026-03-30 17:20:58.309 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.309 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.357 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.358 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.359 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.366 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/app.1df65d9d.js
+2026-03-30 17:20:58.366 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.367 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.360 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/app.043d2c47.css
+2026-03-30 17:20:58.363 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.363 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.367 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.370 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-vendors.f24a310a.css
+2026-03-30 17:20:58.371 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.371 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-vendors.d59642c5.js
+2026-03-30 17:20:58.371 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-296622eb.20e6d994.css
+2026-03-30 17:20:58.371 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/css/chunk-d7d5f59c.a9ffbfcb.css
+2026-03-30 17:20:58.373 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.373 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.374 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.374 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.376 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.374 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.375 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.375 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.377 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.402 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.382 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.393 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.394 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.410 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.428 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-296622eb.e4e811f0.js
+2026-03-30 17:20:58.441 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.428 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-069eb437.907a4e2a.js
+2026-03-30 17:20:58.428 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-0d102d5a.144e3dee.js
+2026-03-30 17:20:58.439 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-0fd67716.d57e2c41.js
+2026-03-30 17:20:58.440 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0af44e.edce7802.js
+2026-03-30 17:20:58.442 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.442 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.452 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.442 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.443 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.444 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.458 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0bd799.d2d95c02.js
+2026-03-30 17:20:58.459 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.444 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.457 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.457 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.459 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.459 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.473 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.473 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.477 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-3b888a65.8737ce4f.js
+2026-03-30 17:20:58.481 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.477 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-2d0da532.0b13c746.js
+2026-03-30 17:20:58.488 [http-nio-8080-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.488 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.488 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.489 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.489 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.489 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.491 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-735c675c.ecb8aa58.js
+2026-03-30 17:20:58.492 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-589faee0.f3951d02.js
+2026-03-30 17:20:58.492 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-3ec4aaa8.a79d19f8.js
+2026-03-30 17:20:58.492 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.493 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.498 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-adb9e944.55c41d5b.js
+2026-03-30 17:20:58.494 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.496 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.497 [http-nio-8080-exec-8] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.498 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.501 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.501 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.501 [http-nio-8080-exec-1] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.501 [http-nio-8080-exec-4] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.501 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-d7d5f59c.42190458.js
+2026-03-30 17:20:58.502 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/webjars/js/chunk-f876db6c.4965fec9.js
+2026-03-30 17:20:58.502 [http-nio-8080-exec-7] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.502 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.503 [http-nio-8080-exec-6] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.503 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.506 [http-nio-8080-exec-10] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.701 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.702 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/swagger-resources
+2026-03-30 17:20:58.702 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.702 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.706 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.707 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/favicon.ico
+2026-03-30 17:20:58.709 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.709 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:20:58.713 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:20:58.713 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/v2/api-docs
+2026-03-30 17:20:58.714 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 17:20:58.714 [http-nio-8080-exec-9] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 17:22:54.173 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:22:54.174 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/auth/login
+2026-03-30 17:22:54.174 [http-nio-8080-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 认证接口，放行
+2026-03-30 17:22:54.180 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - ========== API请求开始 ==========
+2026-03-30 17:22:54.181 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - 接口: AuthController.login()
+2026-03-30 17:22:54.181 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - 请求方式: POST /api/auth/login
+2026-03-30 17:22:54.182 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - 请求参数: {"body":{"password":"a8888888","phone":"19974960002"}}
+2026-03-30 17:22:54.183 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - 客户端IP: 0:0:0:0:0:0:0:1
+2026-03-30 17:22:54.183 [http-nio-8080-exec-5] INFO  com.taskplatform.aspect.ApiLogAspect - =================================
+2026-03-30 17:22:54.183 [http-nio-8080-exec-5] INFO  c.t.controller.AuthController - 用户登录请求: 19974960002
+2026-03-30 17:25:27.678 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 17:25:27.678 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/auth/login
+2026-03-30 17:25:27.679 [http-nio-8080-exec-3] INFO  c.t.filter.JwtAuthenticationFilter - 认证接口，放行
+2026-03-30 17:25:27.682 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - ========== API请求开始 ==========
+2026-03-30 17:25:27.682 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - 接口: AuthController.login()
+2026-03-30 17:25:27.683 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - 请求方式: POST /api/auth/login
+2026-03-30 17:25:27.683 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - 请求参数: {"body":{"password":"a8888888","phone":"19999999991"}}
+2026-03-30 17:25:27.683 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - 客户端IP: 0:0:0:0:0:0:0:1
+2026-03-30 17:25:27.683 [http-nio-8080-exec-3] INFO  com.taskplatform.aspect.ApiLogAspect - =================================
+2026-03-30 17:25:27.684 [http-nio-8080-exec-3] INFO  c.t.controller.AuthController - 用户登录请求: 19999999991
+2026-03-30 18:00:00.015 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行解冻提醒任务
+2026-03-30 18:00:00.095 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 解冻提醒任务执行完成
+2026-03-30 18:05:00.012 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行自动解冻任务
+2026-03-30 18:05:00.092 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 自动解冻任务执行完成
