@@ -111,7 +111,12 @@ public class AuthServiceImpl implements AuthService {
 
     String phone = request.getPhone();
     if (!StringUtils.hasText(phone)) {
-      throw new BusinessException("手机号不能为空");
+      throw new BusinessException("用户名不能为空");
+    }
+
+    // 限制只能admin用户登录
+    if (!"admin".equals(phone)) {
+      throw new BusinessException("系统仅支持管理员登录");
     }
 
     // 1. 查询用户是否存在

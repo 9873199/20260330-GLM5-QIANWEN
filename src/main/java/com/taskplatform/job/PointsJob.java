@@ -13,26 +13,16 @@ import org.springframework.stereotype.Component;
 @Component
 @RequiredArgsConstructor
 public class PointsJob {
-    
+
     private final PointsService pointsService;
-    
+
     /**
      * 每小时检查需要发送解冻提醒的任务
      */
-    @Scheduled(cron = "0 0 * * * ?") // 每小时执行一次
+    @Scheduled(cron = "0 0 * * * ?")
     public void sendUnfreezeRemind() {
         log.info("开始执行解冻提醒任务");
         pointsService.sendUnfreezeRemind();
         log.info("解冻提醒任务执行完成");
-    }
-    
-    /**
-     * 每小时检查需要自动解冻的任务
-     */
-    @Scheduled(cron = "0 5 * * * ?") // 每小时过5分执行
-    public void autoUnfreezePoints() {
-        log.info("开始执行自动解冻任务");
-        pointsService.autoUnfreezePoints();
-        log.info("自动解冻任务执行完成");
     }
 }

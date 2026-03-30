@@ -10,10 +10,9 @@ import javax.validation.constraints.Pattern;
 @Data
 @ApiModel("登录请求参数")
 public class LoginRequest {
-    
-    @NotBlank(message = "手机号不能为空")
-    @Pattern(regexp = "^1[3-9]\\d{9}$", message = "手机号格式不正确")
-    @ApiModelProperty(value = "手机号", required = true, example = "13800138000")
+
+    @NotBlank(message = "用户名不能为空")
+    @ApiModelProperty(value = "用户名（仅支持admin）", required = true, example = "admin")
     private String phone;
     
     // 密码和验证码二选一

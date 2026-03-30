@@ -7,9 +7,6 @@ import org.springframework.stereotype.Component;
 import java.util.Set;
 import java.util.concurrent.TimeUnit;
 
-import lombok.extern.slf4j.Slf4j;
-
-@Slf4j
 @Component
 public class RedisUtils {
     
@@ -110,7 +107,7 @@ public class RedisUtils {
         Set<String> keys = redisTemplate.keys(pattern);
         if (keys != null && !keys.isEmpty()) {
             redisTemplate.delete(keys);
-            log.debug("删除缓存: {} 个", keys.size());
+            System.out.println("删除缓存: " + keys.size() + "个");
         }
     }
     

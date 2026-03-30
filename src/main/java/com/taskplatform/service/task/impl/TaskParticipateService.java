@@ -89,10 +89,11 @@ public class TaskParticipateService
         log.info("用户 {} 加入任务 {}，座位: {}，当前人数: {}/{}", userId, request.getTaskId(), request.getSeatPosition(), newCount,
                 task.getMaxParticipants());
 
-        // 检查是否组局成功
-        if (newCount >= task.getMaxParticipants())
-        {
-            groupSuccessHandler.handle(task);
+        // 检查是否组局成功（最后一人加入后自动组局成功）
+        if (newCount >= task.getMaxParticipants()) {
+            // 重新查询任务获取最新状态
+            Task freshTask = getTaskOrThrow(task.getId());
+            groupSuccessHandler.handle(freshTask);
         }
     }
 
