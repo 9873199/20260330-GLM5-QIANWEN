@@ -7,6 +7,6 @@ INSERT INTO sys_param (param_key, param_name, param_value, param_type, data_type
 ('task.default.maxParticipants', '默认最大参与人数', '4', 1, 'integer', '创建任务时默认的最大参与人数', 3, 1),
 ('points.freeze.days', '积分冻结天数', '7', 1, 'integer', '任务完成后积分冻结的天数', 4, 1);
 
--- 插入admin用户 (密码: 88888888)
-INSERT INTO "user" (phone, password, nickname, status, create_time, update_time) VALUES
-('admin', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iAt6Z5EO', '系统管理员', 1, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+-- 插入admin用户 (密码: 88888888, 用户类型: 2-后台管理用户)
+INSERT INTO "user" (phone, password, nickname, user_type, status, create_time, update_time) VALUES
+('admin', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iAt6Z5EO', '系统管理员', 2, 1, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);

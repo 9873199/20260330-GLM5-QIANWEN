@@ -18,6 +18,7 @@ CREATE TABLE IF NOT EXISTS "user" (
     frozen_amount DECIMAL(10,2) DEFAULT 0,
     points INT DEFAULT 0,
     level INT DEFAULT 1,
+    user_type INT DEFAULT 1 COMMENT '用户类型：1-前台用户，2-后台管理用户',
     status INT DEFAULT 1,
     last_login_ip VARCHAR(50),
     last_login_time TIMESTAMP,

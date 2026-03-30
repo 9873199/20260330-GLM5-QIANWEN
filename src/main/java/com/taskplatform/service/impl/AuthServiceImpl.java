@@ -114,18 +114,20 @@ public class AuthServiceImpl implements AuthService {
       throw new BusinessException("用户名不能为空");
     }
 
-    // 限制只能admin用户登录
-    if (!"admin".equals(phone)) {
-      throw new BusinessException("系统仅支持管理员登录");
-    }
-
     // 1. 查询用户是否存在
     User user = userMapper.selectOne(new LambdaQueryWrapper<User>().eq(User::getPhone, phone));
     if (user == null) {
       throw new BusinessException("用户不存在");
     }
 
-    // 2. 检查用户状态
+    // 2. 检查用户类型是否匹配
+    Integer requestUserType = request.getUserType();
+    if (requestUserType != null && !requestUserType.equals(user.getUserType())) {
+      String expectedType = requestUserType == 1 ? "前台用户" : "后台管理用户";
+      throw new BusinessException("用户类型不匹配，请使用" + expectedType + "入口登录");
+    }
+
+    // 3. 检查用户状态
     if (user.getStatus() != 1) {
       throw new BusinessException("账号已被禁用");
     }

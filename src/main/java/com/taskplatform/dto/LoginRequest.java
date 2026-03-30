@@ -24,4 +24,7 @@ public class LoginRequest {
     
     @ApiModelProperty(value = "登录类型：1-密码登录，2-验证码登录", example = "1")
     private Integer loginType;  // 1-密码登录，2-验证码登录
+
+    @ApiModelProperty(value = "用户类型：1-前台用户，2-后台管理用户", example = "1")
+    private Integer userType;  // 1-前台用户，2-后台管理用户
 }

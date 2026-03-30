@@ -40,6 +40,11 @@ public class User {
 
   private Integer level;
 
+  /**
+   * 用户类型：1-前台用户，2-后台管理用户
+   */
+  private Integer userType;
+
   private Integer status;
 
   private String lastLoginIp;
