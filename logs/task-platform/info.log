@@ -141,3 +141,9 @@ Error starting ApplicationContext. To display the conditions report re-run your 
 2026-03-31 00:58:57.204 [main] INFO  s.d.s.w.s.ApiListingReferenceScanner - Scanning for api listing references
 2026-03-31 00:58:57.464 [main] INFO  s.d.s.w.r.o.CachingOperationNameGenerator - Generating unique operation named: refreshCacheUsingPOST_1
 2026-03-31 00:58:57.538 [main] INFO  c.t.TaskPlatformApplication - Started TaskPlatformApplication in 6.453 seconds (JVM running for 6.871)
+2026-03-31 01:00:00.016 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行解冻提醒任务
+2026-03-31 01:00:00.010 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行解冻提醒任务
+2026-03-31 01:00:00.018 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行解冻提醒任务
+2026-03-31 01:00:00.057 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 解冻提醒任务执行完成
+2026-03-31 01:00:00.072 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 解冻提醒任务执行完成
+2026-03-31 01:00:00.327 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 解冻提醒任务执行完成
