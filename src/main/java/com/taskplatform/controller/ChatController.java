@@ -15,7 +15,6 @@ import com.taskplatform.common.api.ApiResult;
 import com.taskplatform.dto.SendChatRequest;
 import com.taskplatform.service.ChatService;
 import com.taskplatform.util.JwtUtils;
-import com.taskplatform.vo.ChatListVO;
 import com.taskplatform.vo.ChatMessageVO;
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiOperation;
@@ -23,7 +22,7 @@ import lombok.RequiredArgsConstructor;
 
 @Api(tags = "任务聊天")
 @RestController
-@RequestMapping("/chat")
+@RequestMapping("/api/chat")
 @RequiredArgsConstructor
 public class ChatController {
     
@@ -35,18 +34,8 @@ public class ChatController {
     public ApiResult<ChatMessageVO> sendMessage(
             @RequestHeader("Authorization") String token,
             @Valid @RequestBody SendChatRequest request) {
-        Long userId = jwtUtils.getUserIdFromToken(jwtUtils.extractToken(token));
-        ChatMessageVO message = chatService.sendMessage(userId, request);
-        return ApiResult.success("发送成功", message);
-    }
-    
-    @GetMapping("/list/{taskId}")
-    @ApiOperation("获取聊天记录（游标分页）")
-    public ApiResult<ChatListVO> getChatMessages(
-            @PathVariable Long taskId,
-            @RequestParam(required = false) Long lastId,
-            @RequestParam(defaultValue = "20") Integer pageSize) {
-        ChatListVO chatList = chatService.getChatMessages(taskId, lastId, pageSize);
+        Long userId = jwtUtils.getUserIdFromToken(token);
+        ChatMessageVO chatList = chatService.sendMessage(userId, request);
         return ApiResult.success(chatList);
     }
     
@@ -59,12 +48,13 @@ public class ChatController {
         return ApiResult.success(newMessages);
     }
     
+    
     @DeleteMapping("/delete/{messageId}")
     @ApiOperation("删除消息")
     public ApiResult<String> deleteMessage(
             @RequestHeader("Authorization") String token,
             @PathVariable Long messageId) {
-        Long userId = jwtUtils.getUserIdFromToken(jwtUtils.extractToken(token));
+        Long userId = jwtUtils.getUserIdFromToken(token);
         chatService.deleteMessage(messageId, userId);
         return ApiResult.success("删除成功");
     }

@@ -50,6 +50,16 @@ public interface TaskFreezeRecordMapper extends BaseMapper<TaskFreezeRecord> {
     int updateRemindSent(@Param("id") Long id);
     
     /**
+     * 查询即将解冻的记录
+     */
+    @Select("SELECT r.* FROM task_freeze_record r " +
+            "LEFT JOIN task t ON r.task_id = t.id " +
+            "WHERE r.status = 0 " +
+            "AND t.end_time IS NOT NULL " +
+            "AND t.end_time > #{currentTime}")
+    List<TaskFreezeRecord> selectWillUnfreeze(@Param("currentTime") LocalDateTime currentTime);
+    
+    /**
      * 根据交易ID查询
      */
     @Select("SELECT * FROM task_freeze_record WHERE transaction_id = #{transactionId}")

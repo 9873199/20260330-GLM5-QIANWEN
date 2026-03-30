@@ -47,6 +47,13 @@ public class TaskFreezeRecord {
     @TableField(fill = FieldFill.INSERT)
     private LocalDateTime createTime;
     
+    /** 冻结时间 */
+    private LocalDateTime freezeTime;
+    
+    /** 版本号（用于乐观锁） */
+    @Version
+    private Integer version;
+    
     /** 更新时间 */
     @TableField(fill = FieldFill.INSERT_UPDATE)
     private LocalDateTime updateTime;

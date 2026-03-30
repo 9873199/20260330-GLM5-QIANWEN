@@ -51,4 +51,16 @@ public interface PointsTransactionMapper extends BaseMapper<PointsTransaction> {
      */
     @Select("SELECT * FROM points_transaction WHERE biz_id = #{bizId} AND biz_type = #{bizType}")
     List<PointsTransaction> selectByBizId(@Param("bizId") String bizId, @Param("bizType") Integer bizType);
+    
+    /**
+     * 根据用户ID查询交易记录（分页）
+     */
+    @Select("SELECT * FROM points_transaction WHERE user_id = #{userId} ORDER BY create_time DESC LIMIT #{offset}, #{limit}")
+    List<PointsTransaction> selectByUserId(@Param("userId") Long userId, @Param("offset") Integer offset, @Param("limit") Integer limit);
+    
+    /**
+     * 根据业务ID和类型查询
+     */
+    @Select("SELECT * FROM points_transaction WHERE biz_id = #{bizId} AND biz_type = #{bizType}")
+    List<PointsTransaction> selectByBizIdAndType(@Param("bizId") String bizId, @Param("bizType") int bizType);
 }

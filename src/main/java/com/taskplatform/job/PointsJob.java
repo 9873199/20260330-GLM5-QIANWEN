@@ -27,7 +27,7 @@ public class PointsJob {
     }
     
     /**
-     * 每小时检查需要自动解冻的任务
+     * 每小时检查需要自动解冻的任务（任务结束后立即解冻）
      */
     @Scheduled(cron = "0 5 * * * ?") // 每小时过5分执行
     public void autoUnfreezePoints() {
