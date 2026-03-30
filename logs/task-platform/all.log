@@ -9174,3 +9174,19 @@ Caused by: java.sql.SQLSyntaxErrorException: Unknown column 'user_type' in 'fiel
 2026-03-30 22:52:07.506 [http-nio-8081-exec-2] DEBUG o.s.s.w.c.SecurityContextPersistenceFilter - Cleared SecurityContextHolder to complete request
 2026-03-30 23:00:00.009 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行解冻提醒任务
 2026-03-30 23:00:00.165 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 解冻提醒任务执行完成
+2026-03-30 23:08:12.497 [http-nio-8081-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing GET /
+2026-03-30 23:08:12.501 [http-nio-8081-exec-5] DEBUG o.s.s.w.c.SecurityContextPersistenceFilter - Set SecurityContextHolder to empty SecurityContext
+2026-03-30 23:08:12.507 [http-nio-8081-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 23:08:12.514 [http-nio-8081-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/
+2026-03-30 23:08:12.516 [http-nio-8081-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 23:08:12.516 [http-nio-8081-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
+2026-03-30 23:08:12.517 [http-nio-8081-exec-5] WARN  c.t.filter.JwtAuthenticationFilter - 没有找到token
+2026-03-30 23:08:12.520 [http-nio-8081-exec-5] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-03-30 23:08:12.529 [http-nio-8081-exec-5] DEBUG o.s.s.w.a.i.FilterSecurityInterceptor - Failed to authorize filter invocation [GET /] with attributes [authenticated]
+2026-03-30 23:08:12.532 [http-nio-8081-exec-5] DEBUG o.s.s.w.a.Http403ForbiddenEntryPoint - Pre-authenticated entry point called. Rejecting access
+2026-03-30 23:08:12.534 [http-nio-8081-exec-5] DEBUG o.s.s.w.c.SecurityContextPersistenceFilter - Cleared SecurityContextHolder to complete request
+2026-03-30 23:08:12.541 [http-nio-8081-exec-5] DEBUG o.s.security.web.FilterChainProxy - Securing GET /error
+2026-03-30 23:08:12.543 [http-nio-8081-exec-5] DEBUG o.s.s.w.c.SecurityContextPersistenceFilter - Set SecurityContextHolder to empty SecurityContext
+2026-03-30 23:08:12.550 [http-nio-8081-exec-5] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-03-30 23:08:12.552 [http-nio-8081-exec-5] DEBUG o.s.security.web.FilterChainProxy - Secured GET /error
+2026-03-30 23:08:12.595 [http-nio-8081-exec-5] DEBUG o.s.s.w.c.SecurityContextPersistenceFilter - Cleared SecurityContextHolder to complete request

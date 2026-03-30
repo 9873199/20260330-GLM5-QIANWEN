@@ -883,3 +883,7 @@ Error starting ApplicationContext. To display the conditions report re-run your 
 2026-03-30 22:52:07.449 [http-nio-8081-exec-2] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
 2026-03-30 23:00:00.009 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 开始执行解冻提醒任务
 2026-03-30 23:00:00.165 [scheduling-1] INFO  com.taskplatform.job.PointsJob - 解冻提醒任务执行完成
+2026-03-30 23:08:12.507 [http-nio-8081-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - ========== JwtAuthenticationFilter ==========
+2026-03-30 23:08:12.514 [http-nio-8081-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 请求路径: /api/
+2026-03-30 23:08:12.516 [http-nio-8081-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - Authorization header: null
+2026-03-30 23:08:12.516 [http-nio-8081-exec-5] INFO  c.t.filter.JwtAuthenticationFilter - 提取的token: null
