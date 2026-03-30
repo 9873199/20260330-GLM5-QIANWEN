@@ -40,17 +40,16 @@ public class User {
 
   private Integer level;
 
-  private Integer status;
-
-  private String lastLoginIp;
-
-  private LocalDateTime lastLoginTime;
 
   @TableField(fill = FieldFill.INSERT)
   private LocalDateTime createTime;
 
   @TableField(fill = FieldFill.INSERT_UPDATE)
   private LocalDateTime updateTime;
+
+  private LocalDateTime lastLoginTime; // 最后登录时间
+
+  private Integer status; // 用户状态：0-禁用，1-正常
 
   @TableLogic
   private Integer deleted;

@@ -49,6 +49,9 @@ public class WithdrawOrder {
     /** 备注 */
     private String remark;
     
+    /** 真实姓名 */
+    private String realName;
+    
     /** 乐观锁版本号 */
     @Version
     private Integer version;

@@ -24,5 +24,5 @@ public class LoginRequest {
     private String smsCode;
     
     @ApiModelProperty(value = "登录类型：1-密码登录，2-验证码登录", example = "1")
-    private Integer loginType;  // 1-密码登录，2-验证码登录
+    private Integer loginType = 1;
 }

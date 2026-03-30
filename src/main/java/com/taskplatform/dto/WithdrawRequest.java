@@ -26,4 +26,10 @@ public class WithdrawRequest {
     /** 账户姓名 */
     @NotBlank(message = "账户姓名不能为空")
     private String accountName;
+    
+    /** 真实姓名 */
+    private String realName;
+    
+    /** 备注 */
+    private String remark;
 }

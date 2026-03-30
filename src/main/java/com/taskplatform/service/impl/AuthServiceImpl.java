@@ -121,13 +121,7 @@ public class AuthServiceImpl implements AuthService {
     }
 
     // 2. 检查用户状态
-    if (user.getStatus() != 1) {
-      throw new BusinessException("账号已被禁用");
-    }
-
-    // 3. 根据登录类型验证（修复空指针问题）
     Integer loginType = request.getLoginType();
-
     if (loginType == null) {
       // 兼容旧版本：如果没传loginType，根据参数判断
       if (StringUtils.hasText(request.getSmsCode())) {
