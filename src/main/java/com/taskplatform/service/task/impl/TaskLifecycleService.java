@@ -132,20 +132,15 @@ public class TaskLifecycleService {
      * 校验是否可以取消任务
      */
     private void validateCancelTask(Task task) {
-        // 检查任务是否锁定（满员后锁定）
-        if (task.isLocked()) {
-            throw new BusinessException("任务已满员锁定，无法取消");
-        }
-        
         // 检查时间状态
         LocalDateTime now = LocalDateTime.now();
         if (task.getStartTime() != null && now.isAfter(task.getStartTime())) {
             throw new BusinessException("任务已开始，无法取消");
         }
-        
-        // 只有待接单和召集中状态可以取消
-        if (task.getStatus() != 0) {
-            throw new BusinessException("只有待接单的任务可以取消");
+
+        // 只有待接单(召集中)、已满员状态可以取消
+        if (task.getStatus() != 0 && task.getStatus() != 4) {
+            throw new BusinessException("当前任务状态不允许取消");
         }
     }
     

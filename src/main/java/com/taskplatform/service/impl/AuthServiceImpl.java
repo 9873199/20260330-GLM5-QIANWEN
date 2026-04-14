@@ -111,7 +111,7 @@ public class AuthServiceImpl implements AuthService {
 
     String phone = request.getPhone();
     if (!StringUtils.hasText(phone)) {
-      throw new BusinessException("手机号不能为空");
+      throw new BusinessException("用户名不能为空");
     }
 
     // 1. 查询用户是否存在
@@ -120,7 +120,14 @@ public class AuthServiceImpl implements AuthService {
       throw new BusinessException("用户不存在");
     }
 
-    // 2. 检查用户状态
+    // 2. 检查用户类型是否匹配
+    Integer requestUserType = request.getUserType();
+    if (requestUserType != null && !requestUserType.equals(user.getUserType())) {
+      String expectedType = requestUserType == 1 ? "前台用户" : "后台管理用户";
+      throw new BusinessException("用户类型不匹配，请使用" + expectedType + "入口登录");
+    }
+
+    // 3. 检查用户状态
     if (user.getStatus() != 1) {
       throw new BusinessException("账号已被禁用");
     }

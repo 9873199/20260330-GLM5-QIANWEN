@@ -34,9 +34,9 @@ public class JwtUtils {
 
   @PostConstruct
   public void init() {
-    // 从参数表获取Token有效期
-    this.expiration = sysParamService.getLongParam("jwt.expiration", DEFAULT_EXPIRATION) * 1000; // 转换为毫秒
-    log.info("JWT Token有效期已加载: {} 毫秒 ({} 天)", expiration, expiration / 1000 / 60 / 60 / 24);
+    // 使用默认值，避免数据库未初始化时出错
+    this.expiration = DEFAULT_EXPIRATION * 1000; // 转换为毫秒
+    log.info("JWT Token有效期已初始化: {} 毫秒 ({} 天)", expiration, expiration / 1000 / 60 / 60 / 24);
   }
 
   private Key getSigningKey() {
